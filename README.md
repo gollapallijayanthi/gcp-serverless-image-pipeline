@@ -279,7 +279,3 @@ Confirm with `yes`.
 
 ---
 
-## Project Author
-
-Santhoshi
-
